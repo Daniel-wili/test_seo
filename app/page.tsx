@@ -1,65 +1,68 @@
+import { CarouselSize } from "@/components/Carousel";
 import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="w-full bg-green-300">
+      <section className="w-full">
+        <CarouselSize/>
+      </section>
+
+      <section className="w-full bg-white p-10">
+        <h2 className="text-green-700 text-5xl font-bold text-center">About Us</h2>
+        <div className="flex justify-around gap-10 mt-10">
+          <div className="w-full">
+            <img src="/img_1.webp" alt="image de nous" className="w-full object-cover" />
+          </div>
+          <div className="w-full">
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eius voluptatem optio dicta nisi, exercitationem in, harum accusamus amet eos architecto voluptas modi 
+              repudiandae esse itaque vel sit, asperiores cum inventore. Officia repellat fuga tempore neque mollitia iste facere magnam quasi! Inventore hic delectus architecto 
+              excepturi voluptatem. Similique officia molestiae dicta quam tempore, id voluptates quia nam reprehenderit sunt quibusdam provident, nulla in perspiciatis quidem neque 
+              dolores ipsum quod. Consequatur cupiditate corporis excepturi facere recusandae quibusdam beatae ab, ex odio quam aliquid, dignissimos doloremque amet? Qui perspiciatis 
+              maiores magni ipsum ea voluptates. Expedita ducimus ullam optio sint, eaque, animi consequuntur doloremque quo corrupti modi dignissimos nemo nesciunt ut sit rem incidunt 
+              numquam voluptatum aliquid nulla laboriosam culpa quibusdam iure veritatis. At voluptatum laudantium odit ipsum dolor, animi officiis quibusdam voluptas vitae hic ipsa fuga 
+              sint nulla culpa corrupti inventore ad nesciunt? Consequuntur qui totam saepe ad facere, minus repellat nihil vitae similique illo placeat rem, porro laborum omnis odit hic 
+              necessitatibus laudantium amet nobis quia. Nam, soluta cum distinctio quidem ullam libero sapiente quisquam alias dignissimos corrupti, incidunt et facilis a beatae ea repudiandae 
+              similique voluptate error. Quam labore asperiores dolorem vero mollitia possimus? Optio molestiae praesentium voluptatum blanditiis atque iusto accusantium expedita sed recusandae 
+              magni, itaque saepe laborum facere doloremque sunt iure magnam adipisci dolorem animi pariatur quos ullam? Maiores porro provident ipsum doloremque optio exercitationem quos officia, 
+              suscipit eius ipsam possimus modi. Perferendis earum doloremque doloribus vel nemo quae maiores, molestias temporibus fugiat blanditiis autem minima qui amet, pariatur fugit. Accusantium 
+              quae corrupti fuga excepturi animi iusto dolore, illo hic nam provident a nihil, mollitia rem molestias officiis qui quod pariatur minus nobis ipsa! Id maxime alias repellat tenetur doloremque 
+              quos placeat ab veritatis quae voluptatibus tempore, eligendi dicta amet delectus saepe minima ipsam commodi laudantium, eveniet ullam. Aut!
+            </p>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section className="w-full bg-white p-10">
+        <h2 className="text-green-700 text-5xl font-bold text-center">About Us</h2>
+        <div className="flex flex-row-reverse justify-around gap-10 mt-10">
+          <div className="w-full">
+            <img src="/img_1.webp" alt="image de nous" className="w-full object-cover" />
+          </div>
+          <div className="w-full">
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eius voluptatem optio dicta nisi, exercitationem in, harum accusamus amet eos architecto voluptas modi 
+              repudiandae esse itaque vel sit, asperiores cum inventore. Officia repellat fuga tempore neque mollitia iste facere magnam quasi! Inventore hic delectus architecto 
+              excepturi voluptatem. Similique officia molestiae dicta quam tempore, id voluptates quia nam reprehenderit sunt quibusdam provident, nulla in perspiciatis quidem neque 
+              dolores ipsum quod. Consequatur cupiditate corporis excepturi facere recusandae quibusdam beatae ab, ex odio quam aliquid, dignissimos doloremque amet? Qui perspiciatis 
+              maiores magni ipsum ea voluptates. Expedita ducimus ullam optio sint, eaque, animi consequuntur doloremque quo corrupti modi dignissimos nemo nesciunt ut sit rem incidunt 
+              numquam voluptatum aliquid nulla laboriosam culpa quibusdam iure veritatis. At voluptatum laudantium odit ipsum dolor, animi officiis quibusdam voluptas vitae hic ipsa fuga 
+              sint nulla culpa corrupti inventore ad nesciunt? Consequuntur qui totam saepe ad facere, minus repellat nihil vitae similique illo placeat rem, porro laborum omnis odit hic 
+              necessitatibus laudantium amet nobis quia. Nam, soluta cum distinctio quidem ullam libero sapiente quisquam alias dignissimos corrupti, incidunt et facilis a beatae ea repudiandae 
+              similique voluptate error. Quam labore asperiores dolorem vero mollitia possimus? Optio molestiae praesentium voluptatum blanditiis atque iusto accusantium expedita sed recusandae 
+              magni, itaque saepe laborum facere doloremque sunt iure magnam adipisci dolorem animi pariatur quos ullam? Maiores porro provident ipsum doloremque optio exercitationem quos officia, 
+              suscipit eius ipsam possimus modi. Perferendis earum doloremque doloribus vel nemo quae maiores, molestias temporibus fugiat blanditiis autem minima qui amet, pariatur fugit. Accusantium 
+              quae corrupti fuga excepturi animi iusto dolore, illo hic nam provident a nihil, mollitia rem molestias officiis qui quod pariatur minus nobis ipsa! Id maxime alias repellat tenetur doloremque 
+              quos placeat ab veritatis quae voluptatibus tempore, eligendi dicta amet delectus saepe minima ipsam commodi laudantium, eveniet ullam. Aut!
+            </p>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <div className="w-full h-100">
+        <img src="/eau.webp" alt="image" className="w-full h-100" />
+      </div>
+    </main>
   );
 }
