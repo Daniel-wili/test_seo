@@ -22,13 +22,7 @@ export default function Home() {
               dolores ipsum quod. Consequatur cupiditate corporis excepturi facere recusandae quibusdam beatae ab, ex odio quam aliquid, dignissimos doloremque amet? Qui perspiciatis 
               maiores magni ipsum ea voluptates. Expedita ducimus ullam optio sint, eaque, animi consequuntur doloremque quo corrupti modi dignissimos nemo nesciunt ut sit rem incidunt 
               numquam voluptatum aliquid nulla laboriosam culpa quibusdam iure veritatis. At voluptatum laudantium odit ipsum dolor, animi officiis quibusdam voluptas vitae hic ipsa fuga 
-              sint nulla culpa corrupti inventore ad nesciunt? Consequuntur qui totam saepe ad facere, minus repellat nihil vitae similique illo placeat rem, porro laborum omnis odit hic 
-              necessitatibus laudantium amet nobis quia. Nam, soluta cum distinctio quidem ullam libero sapiente quisquam alias dignissimos corrupti, incidunt et facilis a beatae ea repudiandae 
-              similique voluptate error. Quam labore asperiores dolorem vero mollitia possimus? Optio molestiae praesentium voluptatum blanditiis atque iusto accusantium expedita sed recusandae 
-              magni, itaque saepe laborum facere doloremque sunt iure magnam adipisci dolorem animi pariatur quos ullam? Maiores porro provident ipsum doloremque optio exercitationem quos officia, 
-              suscipit eius ipsam possimus modi. Perferendis earum doloremque doloribus vel nemo quae maiores, molestias temporibus fugiat blanditiis autem minima qui amet, pariatur fugit. Accusantium 
-              quae corrupti fuga excepturi animi iusto dolore, illo hic nam provident a nihil, mollitia rem molestias officiis qui quod pariatur minus nobis ipsa! Id maxime alias repellat tenetur doloremque 
-              quos placeat ab veritatis quae voluptatibus tempore, eligendi dicta amet delectus saepe minima ipsam commodi laudantium, eveniet ullam. Aut!
+              sint nulla culpa corrupti inventore ad nesciunt? Consequuntur qui totam saepe ad facere, minus repellat nihil vitae similique illo placeat rem, porro laborum omnis odit hic
             </p>
           </div>
         </div>
@@ -48,13 +42,7 @@ export default function Home() {
               dolores ipsum quod. Consequatur cupiditate corporis excepturi facere recusandae quibusdam beatae ab, ex odio quam aliquid, dignissimos doloremque amet? Qui perspiciatis 
               maiores magni ipsum ea voluptates. Expedita ducimus ullam optio sint, eaque, animi consequuntur doloremque quo corrupti modi dignissimos nemo nesciunt ut sit rem incidunt 
               numquam voluptatum aliquid nulla laboriosam culpa quibusdam iure veritatis. At voluptatum laudantium odit ipsum dolor, animi officiis quibusdam voluptas vitae hic ipsa fuga 
-              sint nulla culpa corrupti inventore ad nesciunt? Consequuntur qui totam saepe ad facere, minus repellat nihil vitae similique illo placeat rem, porro laborum omnis odit hic 
-              necessitatibus laudantium amet nobis quia. Nam, soluta cum distinctio quidem ullam libero sapiente quisquam alias dignissimos corrupti, incidunt et facilis a beatae ea repudiandae 
-              similique voluptate error. Quam labore asperiores dolorem vero mollitia possimus? Optio molestiae praesentium voluptatum blanditiis atque iusto accusantium expedita sed recusandae 
-              magni, itaque saepe laborum facere doloremque sunt iure magnam adipisci dolorem animi pariatur quos ullam? Maiores porro provident ipsum doloremque optio exercitationem quos officia, 
-              suscipit eius ipsam possimus modi. Perferendis earum doloremque doloribus vel nemo quae maiores, molestias temporibus fugiat blanditiis autem minima qui amet, pariatur fugit. Accusantium 
-              quae corrupti fuga excepturi animi iusto dolore, illo hic nam provident a nihil, mollitia rem molestias officiis qui quod pariatur minus nobis ipsa! Id maxime alias repellat tenetur doloremque 
-              quos placeat ab veritatis quae voluptatibus tempore, eligendi dicta amet delectus saepe minima ipsam commodi laudantium, eveniet ullam. Aut!
+              sint nulla culpa corrupti inventore ad nesciunt? Consequuntur qui totam saepe ad facere, minus repellat nihil vitae similique illo placeat rem, porro laborum omnis odit hic
             </p>
           </div>
         </div>

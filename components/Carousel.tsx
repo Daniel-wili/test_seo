@@ -35,7 +35,8 @@ const image = [
 
 export function CarouselSize() {
   return (
-    <Carousel
+    <div className="w-full p-10">
+        <Carousel
       opts={{
         align: "start",
       }}
@@ -53,5 +54,6 @@ export function CarouselSize() {
       <CarouselPrevious />
       <CarouselNext />
     </Carousel>
+    </div>
   )
 }
